@@ -1,0 +1,12 @@
+{
+  "network": "Ethereum Sepolia",
+  "chainId": 11155111,
+  "deployer": "0x8b58a7b0ca52696bbc5934d1f9ae55224e8bdd18",
+  "contract": "ConfidentialPiggyBank",
+  "address": "0xe4Cf2258f19aaeAa89084f1EE82bbE74d811B8fe",
+  "transactionHash": "0x3224bfc78fa24109f57e8518a6a91f13fd05f2089730562bf387016f37f88a8c",
+  "verified": {
+    "blockscout": "https://eth-sepolia.blockscout.com/address/0xe4Cf2258f19aaeAa89084f1EE82bbE74d811B8fe?tab=contract",
+    "sourcify": "https://repo.sourcify.dev/11155111/0xe4Cf2258f19aaeAa89084f1EE82bbE74d811B8fe/"
+  }
+}
